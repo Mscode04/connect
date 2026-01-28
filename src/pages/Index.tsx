@@ -56,7 +56,7 @@ const Index = () => {
               <InteractionTile
                 label="ZLAQA Website"
                 subtext="Platform, vision & science"
-                href="https://zlaqa.com"
+                href="https://www.zlaqa.com"
                 icon={<Globe size={24} />}
                 variant="website"
                 delay={0.6}
