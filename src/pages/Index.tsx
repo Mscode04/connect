@@ -27,7 +27,7 @@ const Index = () => {
             <InteractionTile
               label="Instagram"
               subtext="Stories of confidence & awareness"
-              href="https://instagram.com/zlaqa"
+              href="https://instagram.com/zlaqa.ai"
               icon={<Instagram size={24} />}
               variant="instagram"
               delay={0.3}
@@ -45,7 +45,7 @@ const Index = () => {
             <InteractionTile
               label="ZLAQA Community"
               subtext="Safe, stigma-free support space"
-              href="https://wa.me/community"
+              href="https://chat.whatsapp.com/GJdRe8ZhIHBHwT3TiadtkL"
               icon={<MessageCircle size={24} />}
               variant="community"
               delay={0.5}
